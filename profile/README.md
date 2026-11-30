@@ -9,4 +9,4 @@ Free and open source, written in Rust. No telemetry. They update themselves.</p>
 | <img src="https://raw.githubusercontent.com/rsvr-apps/RSPlayspace/main/docs/brand/rsplayspace-logo-1024.png" width="48"> | **[RSPlayspace](https://github.com/rsvr-apps/RSPlayspace)** | Move, turn and level your playspace. An OpenVR Advanced Settings alternative |
 | <img src="https://raw.githubusercontent.com/rsvr-apps/RSFaceTracking/main/docs/brand/rsfacetracking-logo-1024.png" width="48"> | **[RSFaceTracking](https://github.com/rsvr-apps/RSFaceTracking)** | Eye and face tracking for VRChat, for most headsets. A VRCFaceTracking alternative |
 
-**Get them:** each app's Releases page. **Problems or ideas:** the app's Issues, or *Report a problem* inside the app.
+**Get them:** [RSVR Setup](https://github.com/rsvr-apps/RSVR-Setup/releases) installs all three in one go (or grab each app from its Releases page). **Problems or ideas:** the app's Issues, or *Report a problem* inside the app.
