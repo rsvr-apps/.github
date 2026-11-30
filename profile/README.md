@@ -3,7 +3,7 @@
 <p align="center"><b>Small, fast VR apps for SteamVR.</b><br>
 Free and open source, written in Rust. No telemetry. They update themselves.</p>
 
-<p align="center"><a href="https://github.com/rsvr-apps/RSVR-Setup/releases"><b>⬇ Get RSVR Setup</b></a>: tick the apps you want, press Install.</p>
+<p align="center"><a href="https://github.com/rsvr-apps/RSVR-Setup/releases"><b>⬇ Get RSVR Setup</b></a>: tick the apps you want, press Install. · <a href="https://rsvr-apps.github.io/">Website</a></p>
 
 | | App | |
 |---|---|---|
